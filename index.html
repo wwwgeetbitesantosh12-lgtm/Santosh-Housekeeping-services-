@@ -1,0 +1,1820 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#087f8c">
+
+<title>Santosh Services | Housekeeping & Digital AI</title>
+
+<style>
+:root{
+  --primary:#087f8c;
+  --primary2:#05a6a6;
+  --green:#18b957;
+  --orange:#ff7900;
+  --dark:#10282d;
+  --text:#17272b;
+  --muted:#718086;
+  --bg:#f3f8f9;
+  --card:#fff;
+  --border:#e1edef;
+  --shadow:0 12px 35px rgba(16,40,45,.10);
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:Arial,"Noto Sans Devanagari",sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  padding-bottom:78px;
+}
+
+body.dark{
+  --text:#effafa;
+  --muted:#abc0c3;
+  --bg:#071b1f;
+  --card:#102c31;
+  --border:#24464b;
+}
+
+a{
+  text-decoration:none;
+  color:inherit;
+}
+
+button,input,select,textarea{
+  font:inherit;
+}
+
+button{
+  cursor:pointer;
+}
+
+
+/* HEADER */
+
+header{
+  position:sticky;
+  top:0;
+  z-index:1000;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(15px);
+  border-bottom:1px solid var(--border);
+}
+
+body.dark header{
+  background:rgba(7,27,31,.94);
+}
+
+.header{
+  max-width:1200px;
+  min-height:65px;
+  margin:auto;
+  padding:9px 16px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+}
+
+.logo{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.logo-icon{
+  width:44px;
+  height:44px;
+  border-radius:14px;
+  background:#e6f8f9;
+  display:grid;
+  place-items:center;
+  font-size:23px;
+}
+
+.logo-title{
+  font-size:18px;
+  font-weight:900;
+  color:var(--primary);
+}
+
+.logo-title span{
+  color:var(--orange);
+}
+
+.logo-sub{
+  font-size:9px;
+  color:var(--muted);
+  font-weight:bold;
+}
+
+nav{
+  display:flex;
+  gap:20px;
+}
+
+nav a{
+  font-size:12px;
+  font-weight:900;
+}
+
+nav a:hover{
+  color:var(--primary);
+}
+
+.header-actions{
+  display:flex;
+  gap:7px;
+  align-items:center;
+}
+
+.theme-btn{
+  border:0;
+  background:#edf3f4;
+  border-radius:50%;
+  padding:10px;
+}
+
+.small-btn{
+  padding:9px 12px;
+  border-radius:20px;
+  font-size:11px;
+  font-weight:900;
+}
+
+.wa-btn{
+  background:#e7faee;
+  color:#15994f;
+}
+
+.call-btn{
+  background:var(--primary);
+  color:white;
+}
+
+
+/* HERO */
+
+.hero{
+  max-width:1200px;
+  margin:auto;
+  padding:10px;
+}
+
+.hero-box{
+  min-height:600px;
+  border-radius:30px;
+  padding:55px;
+  display:flex;
+  align-items:center;
+  color:white;
+
+  background:
+  linear-gradient(
+    90deg,
+    rgba(0,45,52,.97),
+    rgba(0,65,75,.55)
+  ),
+  url("https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1800&q=90")
+  center/cover;
+}
+
+.hero-content{
+  max-width:690px;
+}
+
+.badge{
+  display:inline-block;
+  padding:8px 14px;
+  border-radius:30px;
+  background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.25);
+  font-size:12px;
+  font-weight:900;
+  margin-bottom:18px;
+}
+
+.hero h1{
+  font-size:54px;
+  line-height:1.06;
+  margin-bottom:18px;
+}
+
+.hero h1 span{
+  color:#ffd166;
+}
+
+.hero p{
+  max-width:600px;
+  color:#e0f1f2;
+  font-size:17px;
+  line-height:1.6;
+  margin-bottom:25px;
+}
+
+.actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+}
+
+.btn{
+  border:0;
+  padding:14px 20px;
+  border-radius:14px;
+  display:inline-flex;
+  justify-content:center;
+  align-items:center;
+  gap:7px;
+  font-weight:900;
+  transition:.25s;
+}
+
+.btn:hover{
+  transform:translateY(-3px);
+}
+
+.green{
+  background:var(--green);
+  color:white;
+}
+
+.white{
+  background:white;
+  color:var(--primary);
+}
+
+.hero-points{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin-top:25px;
+}
+
+.hero-point{
+  padding:8px 12px;
+  border-radius:12px;
+  background:rgba(255,255,255,.12);
+  font-size:11px;
+}
+
+
+/* COMMON */
+
+.section{
+  max-width:1200px;
+  margin:auto;
+  padding:62px 17px;
+}
+
+.heading{
+  margin-bottom:28px;
+}
+
+.eyebrow{
+  color:var(--orange);
+  font-size:11px;
+  font-weight:900;
+  letter-spacing:1.3px;
+}
+
+.heading h2{
+  font-size:35px;
+  margin-top:5px;
+}
+
+.heading p{
+  max-width:700px;
+  margin-top:8px;
+  color:var(--muted);
+  font-size:14px;
+  line-height:1.6;
+}
+
+
+/* SERVICE CARDS */
+
+.service-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:16px;
+}
+
+.service{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:22px;
+  padding:20px;
+  box-shadow:var(--shadow);
+  transition:.25s;
+}
+
+.service:hover{
+  transform:translateY(-6px);
+}
+
+.icon{
+  width:56px;
+  height:56px;
+  border-radius:17px;
+  background:#e8f8f9;
+  display:grid;
+  place-items:center;
+  font-size:27px;
+  margin-bottom:14px;
+}
+
+.service h3{
+  font-size:16px;
+  margin-bottom:6px;
+}
+
+.service p{
+  color:var(--muted);
+  font-size:12px;
+  line-height:1.5;
+  min-height:48px;
+}
+
+.service-bottom{
+  border-top:1px solid var(--border);
+  margin-top:14px;
+  padding-top:12px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.price{
+  color:var(--orange);
+  font-size:12px;
+  font-weight:900;
+}
+
+.book{
+  padding:8px 11px;
+  border-radius:10px;
+  background:#e8faef;
+  color:#15994f;
+  font-size:11px;
+  font-weight:900;
+}
+
+
+/* OFFER */
+
+.offer{
+  max-width:1165px;
+  margin:0 auto;
+  padding:28px;
+  border-radius:24px;
+  color:white;
+  background:linear-gradient(135deg,#045861,#087f8c);
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+}
+
+.offer h2{
+  font-size:27px;
+}
+
+.offer p{
+  color:#d8eeee;
+  margin-top:5px;
+  font-size:13px;
+}
+
+
+/* DIGITAL */
+
+.digital{
+  background:#edf8fa;
+}
+
+
+/* AI BANNER */
+
+.ai-banner{
+  margin-top:25px;
+  padding:24px;
+  border-radius:22px;
+  color:white;
+  background:linear-gradient(135deg,#34206d,#087f8c);
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+}
+
+.ai-banner h3{
+  font-size:23px;
+}
+
+.ai-banner p{
+  color:#e4ddff;
+  margin-top:6px;
+  font-size:13px;
+}
+
+.ai-list{
+  display:flex;
+  flex-wrap:wrap;
+  gap:7px;
+  margin-top:12px;
+}
+
+.ai-tag{
+  padding:6px 9px;
+  border-radius:9px;
+  background:rgba(255,255,255,.12);
+  font-size:10px;
+}
+
+
+/* PRICING */
+
+.pricing-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:17px;
+}
+
+.plan{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:22px;
+  padding:24px;
+  box-shadow:var(--shadow);
+}
+
+.plan.featured{
+  border:2px solid var(--primary);
+  transform:translateY(-5px);
+}
+
+.plan-tag{
+  display:inline-block;
+  background:#e7f8f9;
+  color:var(--primary);
+  padding:6px 10px;
+  border-radius:20px;
+  font-size:10px;
+  font-weight:900;
+}
+
+.plan h3{
+  margin:15px 0 5px;
+}
+
+.plan-price{
+  color:var(--primary);
+  font-size:30px;
+  font-weight:900;
+}
+
+.plan ul{
+  list-style:none;
+  margin:17px 0;
+}
+
+.plan li{
+  color:var(--muted);
+  padding:7px 0;
+  font-size:13px;
+}
+
+
+/* WHY */
+
+.why{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:15px;
+}
+
+.why-card{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:20px;
+  padding:23px 14px;
+  text-align:center;
+  box-shadow:var(--shadow);
+}
+
+.why-card .big{
+  font-size:31px;
+}
+
+.why-card h3{
+  font-size:15px;
+  margin:7px 0;
+}
+
+.why-card p{
+  color:var(--muted);
+  font-size:12px;
+}
+
+
+/* GALLERY */
+
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:13px;
+}
+
+.gallery img{
+  width:100%;
+  height:210px;
+  object-fit:cover;
+  border-radius:18px;
+}
+
+
+/* REVIEWS */
+
+.reviews{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:17px;
+}
+
+.review{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:20px;
+  padding:22px;
+  box-shadow:var(--shadow);
+}
+
+.stars{
+  color:#ffb400;
+  margin-bottom:8px;
+}
+
+.review p{
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.5;
+}
+
+.reviewer{
+  margin-top:12px;
+  font-weight:900;
+  font-size:13px;
+}
+
+
+/* BOOKING */
+
+.booking{
+  background:white;
+}
+
+body.dark .booking{
+  background:var(--bg);
+}
+
+.booking-box{
+  max-width:820px;
+  margin:auto;
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:24px;
+  padding:28px;
+  box-shadow:var(--shadow);
+}
+
+.steps{
+  display:flex;
+  gap:7px;
+  margin-bottom:22px;
+}
+
+.step{
+  flex:1;
+  text-align:center;
+  background:#eff4f5;
+  color:#65777a;
+  padding:9px;
+  border-radius:10px;
+  font-size:11px;
+  font-weight:900;
+}
+
+.step.active{
+  background:#e7f8f9;
+  color:var(--primary);
+}
+
+.form-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:14px;
+}
+
+.full{
+  grid-column:1/-1;
+}
+
+label{
+  display:block;
+  font-size:12px;
+  font-weight:900;
+  margin-bottom:6px;
+}
+
+input,
+select,
+textarea{
+  width:100%;
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:12px;
+  outline:none;
+  background:var(--card);
+  color:var(--text);
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+  border-color:var(--primary);
+}
+
+.submit{
+  width:100%;
+}
+
+
+/* CONTACT */
+
+.contact{
+  background:var(--dark);
+  color:white;
+}
+
+.contact-inner{
+  max-width:1200px;
+  margin:auto;
+  padding:52px 18px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+}
+
+.contact h2{
+  font-size:30px;
+}
+
+.contact p{
+  color:#b9cccf;
+  margin-top:6px;
+}
+
+.contact-buttons{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+}
+
+
+/* FOOTER */
+
+footer{
+  background:#06191d;
+  color:#a8bec1;
+  text-align:center;
+  padding:20px;
+  font-size:12px;
+}
+
+
+/* MOBILE NAV */
+
+.mobile-bar{
+  display:none;
+}
+
+
+/* TOAST */
+
+.toast{
+  position:fixed;
+  left:50%;
+  bottom:95px;
+  transform:translateX(-50%) translateY(20px);
+  background:#10282d;
+  color:white;
+  padding:13px 18px;
+  border-radius:13px;
+  font-size:12px;
+  font-weight:900;
+  opacity:0;
+  pointer-events:none;
+  transition:.3s;
+  z-index:9999;
+}
+
+.toast.show{
+  opacity:1;
+  transform:translateX(-50%) translateY(0);
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width:1050px){
+
+  nav{
+    display:none;
+  }
+
+  .service-grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .why{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .gallery{
+    grid-template-columns:repeat(2,1fr);
+  }
+}
+
+
+@media(max-width:700px){
+
+  body{
+    padding-bottom:76px;
+  }
+
+  .header{
+    padding:8px 11px;
+  }
+
+  .logo-sub{
+    display:none;
+  }
+
+  .header-actions .call-btn{
+    display:none;
+  }
+
+  .hero{
+    padding:7px;
+  }
+
+  .hero-box{
+    min-height:610px;
+    padding:27px 21px;
+    align-items:flex-end;
+    border-radius:25px;
+  }
+
+  .hero h1{
+    font-size:38px;
+  }
+
+  .hero p{
+    font-size:15px;
+  }
+
+  .section{
+    padding:50px 14px;
+  }
+
+  .heading h2{
+    font-size:29px;
+  }
+
+  .service-grid{
+    display:flex;
+    overflow-x:auto;
+    scroll-snap-type:x mandatory;
+    padding-bottom:10px;
+  }
+
+  .service{
+    min-width:250px;
+    scroll-snap-align:start;
+  }
+
+  .offer{
+    margin:0 14px;
+    padding:24px 19px;
+    flex-direction:column;
+    align-items:flex-start;
+  }
+
+  .offer h2{
+    font-size:23px;
+  }
+
+  .ai-banner{
+    flex-direction:column;
+    align-items:flex-start;
+  }
+
+  .pricing-grid{
+    grid-template-columns:1fr;
+  }
+
+  .plan.featured{
+    transform:none;
+  }
+
+  .why{
+    grid-template-columns:1fr 1fr;
+  }
+
+  .gallery{
+    grid-template-columns:1fr 1fr;
+  }
+
+  .gallery img{
+    height:150px;
+  }
+
+  .reviews{
+    display:flex;
+    overflow-x:auto;
+  }
+
+  .review{
+    min-width:275px;
+  }
+
+  .form-grid{
+    grid-template-columns:1fr;
+  }
+
+  .full{
+    grid-column:auto;
+  }
+
+  .contact-inner{
+    display:block;
+    padding:45px 18px;
+  }
+
+  .contact-buttons{
+    margin-top:20px;
+  }
+
+  .mobile-bar{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:8px;
+    position:fixed;
+    left:0;
+    right:0;
+    bottom:0;
+    z-index:5000;
+    padding:9px;
+    background:var(--card);
+    border-top:1px solid var(--border);
+    box-shadow:0 -8px 25px rgba(0,0,0,.12);
+  }
+
+  .mobile-bar a{
+    padding:12px;
+    text-align:center;
+    border-radius:13px;
+    font-size:13px;
+    font-weight:900;
+  }
+
+  .mobile-wa{
+    background:#25d366;
+    color:white;
+  }
+
+  .mobile-call{
+    background:var(--primary);
+    color:white;
+  }
+}
+</style>
+</head>
+
+
+<body>
+
+
+<!-- HEADER -->
+
+<header>
+
+<div class="header">
+
+<a href="#home" class="logo">
+
+<div class="logo-icon">
+🧹
+</div>
+
+<div>
+
+<div class="logo-title">
+Santosh <span>Services</span>
+</div>
+
+<div class="logo-sub">
+Clean • Create • Grow
+</div>
+
+</div>
+
+</a>
+
+
+<nav>
+
+<a href="#housekeeping">
+Housekeeping
+</a>
+
+<a href="#digital">
+Digital + AI
+</a>
+
+<a href="#pricing">
+Plans
+</a>
+
+<a href="#booking">
+Booking
+</a>
+
+</nav>
+
+
+<div class="header-actions">
+
+<button
+class="theme-btn"
+onclick="toggleTheme()">
+🌙
+</button>
+
+
+<a
+href="https://wa.me/918435160960"
+target="_blank"
+class="small-btn wa-btn">
+
+💬 WhatsApp
+
+</a>
+
+
+<a
+href="tel:+918435160960"
+class="small-btn call-btn">
+
+☎️ Call
+
+</a>
+
+</div>
+
+</div>
+
+</header>
+
+
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<div class="hero-box">
+
+<div class="hero-content">
+
+<div class="badge">
+⭐ Professional & Affordable Services
+</div>
+
+
+<h1>
+
+साफ़ घर,
+<span>बेहतर Digital पहचान!</span>
+
+</h1>
+
+
+<p>
+
+Housekeeping, Digital Marketing,
+Poster, Video Editing, Mobile App
+Development और AI Content Creation —
+सभी services एक ही जगह।
+
+</p>
+
+
+<div class="actions">
+
+<a
+href="#booking"
+class="btn green">
+
+🧹 Book Service
+
+</a>
+
+
+<a
+href="tel:+918435160960"
+class="btn white">
+
+☎️ Call Now
+
+</a>
+
+</div>
+
+
+<div class="hero-points">
+
+<div class="hero-point">
+💰 ₹99 से शुरू
+</div>
+
+<div class="hero-point">
+📲 WhatsApp Booking
+</div>
+
+<div class="hero-point">
+🤖 AI Services
+</div>
+
+<div class="hero-point">
+⚡ Quick Response
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- HOUSEKEEPING -->
+
+<section id="housekeeping">
+
+<div class="section">
+
+<div class="heading">
+
+<div class="eyebrow">
+FIRST SERVICE
+</div>
+
+<h2>
+🧹 Housekeeping Services
+</h2>
+
+<p>
+घर, ऑफिस, क्लिनिक और अन्य स्थानों
+की professional cleaning services।
+</p>
+
+</div>
+
+
+<div class="service-grid">
+
+
+<div class="service">
+
+<div class="icon">
+🏠
+</div>
+
+<h3>
+Home Cleaning
+</h3>
+
+<p>
+घर की सामान्य और विशेष सफाई।
+</p>
+
+<div class="service-bottom">
+
+<span class="price">
+₹99 से शुरू
+</span>
+
+<a href="#booking" class="book">
+Book
+</a>
+
+</div>
+
+</div>
+
+
+
+<div class="service">
+
+<div class="icon">
+🛁
+</div>
+
+<h3>
+Bathroom Cleaning
+</h3>
+
+<p>
+Bathroom की deep cleaning service।
+</p>
+
+<div class="service-bottom">
+
+<span class="price">
+₹99 से शुरू
+</span>
+
+<a href="#booking" class="book">
+Book
+</a>
+
+</div>
+
+</div>
+
+
+
+<div class="service">
+
+<div class="icon">
+🍳
+</div>
+
+<h3>
+Kitchen Cleaning
+</h3>
+
+<p>
+Kitchen की detailed cleaning।
+</p>
+
+<div class="service-bottom">
+
+<span class="price">
+₹149 से शुरू
+</span>
+
+<a href="#booking" class="book">
+Book
+</a>
+
+</div>
+
+</div>
+
+
+
+<div class="service">
+
+<div class="icon">
+🏢
+</div>
+
+<h3>
+Office Cleaning
+</h3>
+
+<p>
+Office एवं commercial cleaning।
+</p>
+
+<div class="service-bottom">
+
+<span class="price">
+₹299 से शुरू
+</span>
+
+<a href="#booking" class="book">
+Book
+</a>
+
+</div>
+
+</div>
+
+
+
+<div class="service">
+
+<div class="icon">
+🏥
+</div>
+
+<h3>
+Clinic Cleaning
+</h3>
+
+<p>
+Clinic एवं संस्थानों की सफाई।
+</p>
+
+<div class="service-bottom">
+
+<span class="price">
+₹299 से शुरू
+</span>
+
+<a href="#booking" class="book">
+Book
+</a>
+
+</div>
+
+</div>
+
+
+
+<div class="service">
+
+<div class="icon">
+🪟
+</div>
+
+<h3>
+Glass Cleaning
+</h3>
+
+<p>
+Window एवं glass surface cleaning।
+</p>
+
+<div class="service-bottom">
+
+<span class="price">
+₹149 से शुरू
+</span>
+
+<a href="#booking" class="book">
+Book
+</a>
+
+</div>
+
+</div>
+
+
+
+<div class="service">
+
+<div class="icon">
+🛋️
+</div>
+
+<h3>
+Sofa Cleaning
+</h3>
+
+<p>
+Sofa एवं carpet cleaning।
+</p>
+
+<div class="service-bottom">
+
+<span class="price">
+₹199 से शुरू
+</span>
+
+<a href="#booking" class="book">
+Book
+</a>
+
+</div>
+
+</div>
+
+
+
+<div class="service">
+
+<div class="icon">
+✨
+</div>
+
+<h3>
+Deep Cleaning
+</h3>
+
+<p>
+पूरे घर की special deep cleaning।
+</p>
+
+<div class="service-bottom">
+
+<span class="price">
+₹499 से शुरू
+</span>
+
+<a href="#booking" class="book">
+Book
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- OFFER -->
+
+<div class="offer">
+
+<div>
+
+<h2>
+🔥 Special Cleaning Offer
+</h2>
+
+<p>
+Housekeeping Service ₹99 से शुरू।
+आज ही booking करें।
+</p>
+
+</div>
+
+
+<a
+href="https://wa.me/918435160960?text=नमस्ते%20मुझे%20Housekeeping%20Service%20की%20जानकारी%20चाहिए।"
+target="_blank"
+class="btn green">
+
+💬 WhatsApp Booking
+
+</a>
+
+</div>
+
+
+
+<!-- DIGITAL + AI -->
+
+<section
+class="digital"
+id="digital">
+
+<div class="section">
+
+
+<div class="heading">
+
+<div class="eyebrow">
+SECOND SERVICE
+</div>
+
+<h2>
+💻 Digital & AI Services
+</h2>
+
+<p>
+Business promotion, creative design,
+digital marketing और AI-powered
+content creation की सुविधाएँ।
+</p>
+
+</div>
+
+
+<div class="service-grid">
+
+
+<!-- POSTER -->
+
+<div class="service">
+
+<div class="icon">
+🎨
+</div>
+
+<h3>
+Poster Making
+</h3>
+
+<p>
+Business, offer, festival और
+social media posters।
+</p>
+
+<div class="service-bottom">
+
+<span class="price">
+Custom
+</span>
+
+<a href="#booking" class="book">
+Start
+</a>
+
+</div>
+
+</div>
+
+
+
+<!-- VIDEO -->
+
+<div class="service">
+
+<div class="icon">
+🎬
+</div>
+
+<h3>
+Video Editing
+</h3>
+
+<p>
+Reels, Shorts और promotional
+business videos।
+</p>
+
+<div class="service-bottom">
+
+<span class="price">
+Custom
+</span>
+
+<a href="#booking" class="book">
+Start
+</a>
+
+</div>
+
+</div>
+
+
+
+<!-- APP -->
+
+<div class="service">
+
+<div class="icon">
+📱
+</div>
+
+<h3>
+Mobile App Development
+</h3>
+
+<p>
+Business और utility mobile apps।
+</p>
+
+<div class="service-bottom">
+
+<span class="price">
+Custom
+</span>
+
+<a href="#booking" class="book">
+Start
+</a>
+
+</div>
+
+</div>
+
+
+
+<!-- ADS -->
+
+<div class="service">
+
+<div class="icon">
+📢
+</div>
+
+<h3>
+Ad Making
+</h3>
+
+<p>
+Business advertisement और
+promotional creatives।
+</p>
+
+<div class="service-bottom">
+
+<span class="price">
+Custom
+</span>
+
+<a href="#booking" class="book">
+Start
+</a>
+
+</div>
+
+</div>
+
+
+
+<!-- SOCIAL -->
+
+<div class="service">
+
+<div class="icon">
+📲
+</div>
+
+<h3>
+Social Media Management
+</h3>
+
+<p>
+Facebook, Instagram और WhatsApp
+content management।
+</p>
+
+<div class="service-bottom">
+
+<span class="price">
+Custom
+</span>
+
+<a href="#booking" class="book">
+Start
+</a>
+
+</div>
+
+</div>
+
+
+
+<!-- PHOTO -->
+
+<div class="service">
+
+<div class="icon">
+🖼️
+</div>
+
+<h3>
+Photo Editing
+</h3>
+
+<p>
+Product और professional photo editing।
+</p>
+
+<div class="service-bottom">
+
+<span class="price">
+Custom
+</span>
+
+<a href="#booking" class="book">
+Start
+</a>
+
+</div>
+
+</div>
+
+
+
+<!-- DIGITAL MARKETING -->
+
+<div class="service">
+
+<div class="icon">
+📣
+</div>
+
+<h3>
+Digital Marketing
+</h3>
+
+<p>
+Online promotion और business
+marketing solutions।
+</p>
+
+<div class="service-bottom">
+
+<span class="price">
+Custom
+</span>
+
+<a href="#booking" class="book">
+Start
+</a>
+
+</div>
+
+</div>
+
+
+
+<!-- AI CONTENT -->
+
+<div class="service">
+
+<div class="icon">
+🤖
+</div>
+
+<h3>
+AI Content Creation
+</h3>
+
+<p>
+AI से Poster, Video, Voice,
+Script, Ads और Social Content।
+</p>
+
+<div class="service-bottom">
+
+<span class="price">
+Custom
+</span>
+
+<a href="#booking" class="book">
+Start
+</a>
+
+</div>
+
+</div>
+
+
+
+<!-- AI POSTER -->
+
+<div class="service">
+
+<div class="icon">
+🧠
+</div>
+
+<h3>
+AI Poster Creation
+</h3>
+
+<p>
+AI से creative business,
+festival और promotional posters।
+</p>
+
+<div class="service-bottom">
+
+<span class="price">
+Custom
+</span>
+
+<a href="#booking" class="book">
+Start
+</a>
+
+</div>
+
+</div>
+
+
+
+<!-- AI VIDEO -->
+
+<div class="service">
+
+<div class="icon">
+🎥
+</div>
+
+<h3>
+AI Video Creation
+</h3>
+
+<p>
+AI promotional videos,
+reels और advertisements।
+</p>
+
+<div class="service-bottom">
+
+<span class="price">
+Custom
+</span>
+
+<a href="#booking" class="book">
+Start
+</a>
+
+</div>
+
+</div>
+
+
+
+<!-- AI VOICE -->
+
+<div class="service">
+
+<div class="icon">
+🎙️
+</div>
+
+<h3>
+AI Voice & Voiceover
+</h3>
+
+<p>
+Promotional videos के लिए
+AI voiceover।
+</p>
+
+<div class="service-bottom">
+
+<span class="price">
+Custom
+</span>
+
+<a href="#booking" class="book">
+Start
+</a>
+
+</div>
+
+</div>
+
+
+
+<!-- AI SCRIPT -->
+
+<div class="service">
+
+<div class="icon">
+✍️
+</div>
+
+<h3>
+AI Script Writing
+</h3>
+
+<p>
+YouTube, Reels, Ads और
+business scripts।
+</p>
+
+<div class="service-bottom">
+
+<span class="price">
+Custom
+</span>
+
+<a href="#booking" class="book">
+Start
+</a>
+
+</div>
+
+</div>
+
+
+
+<!-- AI SOCIAL -->
+
+<div class="service">
+
+<div class="icon">
+📱
+</
